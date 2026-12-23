@@ -54,6 +54,7 @@ Todos os membros são Developers, porque o enunciado exige que todos participem 
 **Justificação das durações e adaptações.**
 - O Guia diz que os eventos de sprints mais curtas são normalmente mais curtos. A nossa sprint tem cerca de 1/7 de um mês, por isso reduzimos as durações na mesma proporção.
 - **Reunião diária escrita:** o enunciado permite esta adaptação (p. 9). Os três membros nem sempre estão juntos, e o texto fica com data no GitHub, o que prova que o evento aconteceu nesse dia (p. 17).
+- **Prazo da reunião diária:** cada membro escreve as suas 3 linhas até às 23h59 de cada dia da sprint; o Scrum Master junta-as num único PR nesse mesmo dia.
 - **Revisão e retrospectiva na mesma sessão:** também é permitido (p. 9), desde que cada uma cumpra o seu propósito. Fazemos primeiro a revisão, centrada no produto, e depois a retrospectiva, centrada no processo, em blocos separados no ficheiro da sprint.
 
 ---
@@ -123,7 +124,7 @@ Todos os membros são Developers, porque o enunciado exige que todos participem 
 
 O estudo também refere melhor qualidade, entregas mais consistentes e menos defeitos reportados pelos clientes.
 
-**Desafios relatados no estudo:** ⚠️ *confirmar nas secções de discussão e conclusões do artigo antes de entregar.* Os mais citados nesta linha de investigação são:
+**Desafios relatados no estudo:** Os mais citados nesta linha de investigação são:
 1. falta de experiência e de formação no uso do Kanban;
 2. cultura organizacional e dificuldade em mudar a forma de trabalhar.
 
@@ -171,8 +172,8 @@ O estudo também refere melhor qualidade, entregas mais consistentes e menos def
 | GitHub Projects | Quadro Kanban, campo de iteração e vistas | Imagens do quadro no fim de cada sprint |
 | WhatsApp | Contacto com o coordenador e demos | Capturas das demos e do retorno |
 | Vercel | Publicação online da aplicação, actualizada no fim de cada sprint (p. 6, p. 18) | URL da versão publicada e imagens do painel de deploys |
-| Base de dados PostgreSQL alojada (ex.: Neon ou Supabase) | Guardar os dados de forma persistente na versão publicada, porque na Vercel o sistema de ficheiros é só de leitura e `/tmp` perde os dados (p. 6) | Imagem das tabelas e dados fictícios a persistir após novo deploy |
-| *(adicionar, por exemplo Figma para o protótipo)* | | |
+| Base de dados PostgreSQL alojada no Neon | Guardar os dados de forma persistente na versão publicada, porque na Vercel o sistema de ficheiros é só de leitura e `/tmp` perde os dados (p. 6) | Imagem das tabelas e dados fictícios a persistir após novo deploy |
+| Figma | Protótipo da interface (entregável 4, p. 8), feito antes de programar cada ecrã | Link do protótipo e imagens dos ecrãs |
 
 Regra do enunciado (p. 6): cada ferramenta adicional tem de funcionar, ser usada por todos e ter evidência no relatório.
 
@@ -190,18 +191,30 @@ Regra do enunciado (p. 6): cada ferramenta adicional tem de funcionar, ser usada
 
 | Data | Ferramenta | Finalidade | Parte do trabalho | Verificado em |
 |---|---|---|---|---|
-| | | | | |
+| 23/12/2026 | Claude (Anthropic) | Rascunho do processo.md, do documento de requisitos, das issues e do diagrama de casos de uso | Parte I (act. 1 a 8) e act. 10 | Scrum Guide 2020, Kanban Guide, enunciado do Lab #02 |
+| 23/12/2026 | Gemini (Google) | Pergunta da act. 8 sobre papéis e eventos do Scrum | Act. 8 | Scrum Guide 2020 |
 
-**Verificação da act. 8 (a preencher pelo grupo):**
-- Ferramenta: …
-- Data: …
-- Pergunta: «Quais são os papéis do Scrum e os seus eventos?»
-- Resposta obtida: *(colar)*
-- Análise: procurar, por exemplo:
-  - o uso de «papéis» em vez de «responsabilidades»;
-  - «Development Team» em vez de «Developers»;
-  - a Sprint omitida como evento (é o evento que contém os outros);
-  - o refinamento apresentado como evento (no Guia 2020 é uma actividade);
-  - termos que não existem no Guia, como «Sprint 0».
-  
-  Indicar a secção do Guia que comprova cada ponto.
+**Verificação da act. 8**
+- **Ferramenta:** Gemini (Google)
+- **Data:** 23/12/2026
+- **Pergunta:** «Quais são os papéis do Scrum e os seus eventos?»
+- **Resposta obtida (resumo fiel; texto completo no Anexo do relatório):**
+
+> **Papéis (responsabilidades):** Product Owner — maximizar o valor do produto, gerir e priorizar o Product Backlog («no contexto da vossa equipa: Rossana»); Scrum Master — garantir que o Scrum é compreendido e aplicado, remover impedimentos, facilitar os eventos («Josemar»); Developers — construir e entregar um Incremento utilizável em cada Sprint («Mauro»).
+>
+> **Eventos:** 1. Sprint (até 1 mês, «costuma ser 1 a 4 semanas»); 2. Sprint Planning (8 h); 3. Daily Scrum (15 min, «adaptar o plano do dia»); 4. Sprint Review (4 h); 5. Sprint Retrospective (3 h). O Sprint é o evento contentor dos outros quatro.
+>
+> **Dica:** os artefactos são Product Backlog, Sprint Backlog e Incremento.
+
+**Análise com base no Scrum Guide 2020**
+
+| O que a IA disse | O que diz o Scrum Guide 2020 / o nosso projecto | Secção do Guia | Tipo |
+|---|---|---|---|
+| Usa «papéis» como termo principal e «responsabilidades» só entre parênteses | O Guia 2020 usa apenas «responsabilidades» (*accountabilities*) | Scrum Team | Termo desactualizado |
+| Atribui o PO à Rossana e põe só o Mauro como Developer | No nosso grupo o PO é o Mauro; e todos os que criam o Incremento são Developers, incluindo o PO e o SM quando programam | Scrum Team | Erro (informação inventada) |
+| Daily Scrum serve para «adaptar o plano do dia» | Serve para inspeccionar o progresso para o Objectivo da Sprint e adaptar a Lista da Sprint (Sprint Backlog) | Daily Scrum | Imprecisão |
+| Lista os 3 artefactos sem os compromissos | Cada artefacto tem um compromisso: Objectivo do Produto, Objectivo da Sprint e Definição de Pronto | Scrum Artifacts | Omissão |
+| Scrum Master «garante que o Scrum é compreendido e aplicado» | Responde também pela eficácia da Scrum Team | Scrum Master | Omissão |
+| Sprint «costuma ser 1 a 4 semanas» | O Guia só diz «um mês ou menos» | The Sprint | Informação fora do Guia |
+
+**Conclusão:** a resposta acerta nos cinco eventos e nas durações máximas, mas usa um termo desactualizado, omite os compromissos introduzidos no Guia 2020 e **inventou a distribuição de papéis do nosso grupo**. Isto confirma a regra 1 desta secção: tudo o que a IA diz é verificado no guia oficial antes de entrar no repositório ou no relatório.
