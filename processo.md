@@ -16,8 +16,8 @@
 |---|---|---|
 | **Indivíduos e interacções** mais do que processos e ferramentas | Quando uma issue bloqueia, falamos com o colega no mesmo dia (WhatsApp ou chamada) em vez de esperar pela reunião seguinte. | O GitHub Projects e o fluxo de PRs continuam obrigatórios: são a evidência do processo. |
 | **Software em funcionamento** mais do que documentação abrangente | No fim de cada sprint mostramos uma versão a funcionar (etiqueta `sprint-N`), mesmo que pequena, em vez de entregar só documentos. | O documento de requisitos, os casos de uso e o README continuam a ser entregáveis (p. 7–8). |
-| **Colaboração com o cliente** mais do que negociação de contratos | Enviamos ao coordenador de turno um protótipo e uma demo curta em cada revisão da sprint e registamos o retorno. | A lista de pedidos do coordenador (p. 4–5) e o produto mínimo continuam a ser o nosso compromisso. |
-| **Responder à mudança** mais do que seguir um plano | Se o coordenador mudar uma prioridade, o PO reordena a lista do produto antes do planeamento seguinte. | O planeamento de cada sprint e o calendário das 5 sprints continuam a orientar o trabalho. |
+| **Colaboração com o cliente** mais do que negociação de contratos | Em cada revisão da sprint enviamos ao coordenador de turno, no grupo de WhatsApp da turma ou na aula, uma demo curta (capturas ou vídeo de 1 a 2 minutos) e registamos o retorno no ficheiro da sprint; se não houver retorno, o PO representa o coordenador. | A lista de pedidos do coordenador (p. 4–5) e o produto mínimo continuam a ser o nosso compromisso. |
+| **Responder à mudança** mais do que seguir um plano | Se o coordenador mudar uma prioridade, o PO reordena a lista do produto antes do planeamento seguinte; por exemplo, os pedidos rejeitados (agendar reuniões e notificações) voltam à lista se o coordenador os pedir numa revisão. | O planeamento de cada sprint e o calendário das 5 sprints continuam a orientar o trabalho. |
 
 **Porque «mais do que» não significa «em vez de».** No exemplo do terceiro valor, mostrar o protótipo ao coordenador é mais importante do que discutir cláusulas do pedido, mas o pedido inicial não desaparece: os cinco módulos do produto mínimo continuam a ser obrigatórios. O Manifesto diz que os itens da esquerda valem mais, mas reconhece que os da direita também têm valor.
 
@@ -66,7 +66,7 @@ Todos os membros são Developers, porque o enunciado exige que todos participem 
 > Dar aos coordenadores de turno de uma escola de ensino médio industrial uma caderneta digital única, usável no computador e no telemóvel, para registar e consultar turmas, alunos, ocorrências e medidas, e o histórico de cada aluno, substituindo os cadernos e as folhas dispersas.
 
 **Objectivo da Sprint 1**
-> Ter o projecto montado, com repositório, quadro e lista do produto, e uma primeira versão da aplicação, a funcionar localmente e publicada na Vercel com a base de dados alojada, em que o utilizador entra com palavra-passe e vê apenas o menu permitido ao seu perfil.
+> Ter o projecto montado, com repositório, quadro e lista do produto, e uma primeira versão da aplicação, a funcionar localmente e publicada na Vercel com a base de dados alojada, em que o utilizador entra com palavra-passe e vê apenas o menu do seu perfil (HU01) e o administrador cria utilizadores e atribui-lhes um perfil (HU02).
 
 **Definição de Pronto** — um item só está «Pronto» quando:
 1. cumpre todos os critérios de aceitação da issue;
