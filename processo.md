@@ -109,7 +109,7 @@ Todos os membros são Developers, porque o enunciado exige que todos participem 
 
 **Justificação do limite de WIP = 3.** Somos três Developers. Com no máximo um item em curso por pessoa, cada um termina antes de começar outro, o que reduz o tempo de ciclo e evita trabalho parado. Se um item ficar bloqueado, a prioridade passa a ser desbloqueá-lo ou revê-lo, não começar outro. Revemos este limite nas retrospectivas.
 
-*(Inserir aqui a imagem do quadro.)*
+<img width="612" height="283" alt="quadro-sprint0" src="https://github.com/user-attachments/assets/855207f1-afab-4ef2-be3f-6da976ad11c7" />
 
 ---
 
