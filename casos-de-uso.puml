@@ -1,0 +1,51 @@
+@startuml
+' Diagrama de casos de uso — Caderneta Digital do Coordenador de Turno
+' Pode ser aberto em planttext.com ou na extensão PlantUML do VS Code
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Utilizador" as U
+actor "Coordenador de turno" as C
+actor "Administrador" as A
+actor "Direcção" as D
+
+C -|> U
+A -|> U
+D -|> U
+
+rectangle "Caderneta Digital do Coordenador de Turno" {
+  usecase "Autenticar-se" as UC01 #D6E8FF
+  usecase "Gerir utilizadores e perfis" as UC02 #D6E8FF
+  usecase "Gerir turnos, cursos, classes e turmas" as UC03 #D6E8FF
+  usecase "Gerir alunos" as UC04 #D6E8FF
+  usecase "Registar ocorrência" as UC05 #D6E8FF
+  usecase "Associar vários alunos à ocorrência" as UC06 #D6E8FF
+  usecase "Registar medidas aplicadas" as UC07 #D6E8FF
+  usecase "Consultar histórico do aluno" as UC08 #D6E8FF
+  usecase "Registar testemunhas e intervenientes" as UC09
+  usecase "Acompanhar cumprimento das medidas" as UC10
+  usecase "Registar encarregados de educação" as UC11
+  usecase "Registar contactos com encarregados" as UC12
+  usecase "Gerar relatórios e indicadores" as UC13
+}
+
+U --> UC01
+A --> UC02
+A --> UC03
+C --> UC04
+C --> UC05
+C --> UC07
+C --> UC08
+C --> UC10
+C --> UC11
+C --> UC12
+C --> UC13
+D --> UC13
+
+UC05 ..> UC06 : <<include>>
+UC09 ..> UC05 : <<extend>>
+
+legend right
+  Azul = produto mínimo (enunciado, p. 5)
+endlegend
+@enduml
