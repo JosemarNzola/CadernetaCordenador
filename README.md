@@ -14,7 +14,7 @@ turmas, alunos, ocorrências, medidas e histórico dos alunos.
 | Rossana Bastos | 20242836 | Developer                 |
 
 ## Links
-- Quadro Kanban: <link do quadro>
+- Quadro Kanban: https://github.com/users/JosemarNzola/projects/1
 - Aplicação publicada: <link da Vercel, quando existir>
 - Acordo de trabalho: [processo.md](processo.md)
 - Requisitos: [requisitos.md](requisitos.md)
