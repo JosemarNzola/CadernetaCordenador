@@ -4,7 +4,7 @@ Aplicação web responsiva para apoiar os coordenadores de turno na gestão de
 turmas, alunos, ocorrências, medidas e histórico dos alunos.
 
 **Disciplina:** Engenharia de Software I — Lab #02 (ISPTEC, 2026/2027)
-**Turma:**EINF5_M3  ·  **Grupo:** G1
+**Turma:** EINF5_M3 · **Grupo:** G1
 
 ## Membros
 | Nome           | Número   | Responsabilidade no Scrum |
