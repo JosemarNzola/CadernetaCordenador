@@ -20,7 +20,7 @@ Ter a primeira versão da aplicação a funcionar localmente e publicada na Verc
 | Issue | Título | Responsável | Revisor |
 |---|---|---|---|
 | #19 | TEC01 — Configurar projecto, base de dados e publicação | Josemar | Mauro |
-| #1 | HU01 — Autenticação por palavra-passe | Mauro | Josemar |
+| #2 | HU01 — Autenticação por palavra-passe | Mauro | Josemar |
 | #20 | DOC01 — Rever secções 3 e 7 do processo.md | Josemar | Rossana |
 | #21 | DOC02 — Rever secções 2 e 6 do processo.md | Rossana | Josemar |
 
