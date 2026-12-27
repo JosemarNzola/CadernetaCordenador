@@ -118,10 +118,9 @@ Todos os membros são Developers, porque o enunciado exige que todos participem 
 
 *Fonte: AHMAD, M. O.; MARKKULA, J.; OIVO, M. Kanban in software development: A systematic literature review. SEAA 2013.*
 
-**Benefícios relatados no estudo** (resumo do artigo):
-1. melhoria do tempo de entrega do software (*lead time*);
-2. melhoria da comunicação e da coordenação na equipa.
-
+**Desafios relatados no estudo** (confirmados na apresentação dos autores, slide 10 «Challenges»):
+1. falta de experiência e de formação no uso do Kanban («Lack of specialized skills and training»);
+2. cultura organizacional e dificuldade em mudar a forma de trabalhar («Hard to change organizational culture and philosophy»).
 O estudo também refere melhor qualidade, entregas mais consistentes e menos defeitos reportados pelos clientes.
 
 **Desafios relatados no estudo:** Os mais citados nesta linha de investigação são:
