@@ -15,13 +15,36 @@ turmas, alunos, ocorrências, medidas e histórico dos alunos.
 
 ## Links
 - Quadro Kanban: https://github.com/users/JosemarNzola/projects/1
-- Aplicação publicada: <link da Vercel, quando existir>
+- Aplicação publicada: https://caderneta-cordenador.vercel.app/
 - Acordo de trabalho: [processo.md](processo.md)
 - Requisitos: [requisitos.md](requisitos.md)
 - Registo das sprints: [sprints/](sprints/)
 
 ## 1. Documentação técnica
-*(a preencher: requisitos, instalação e como executar localmente)*
+**Tecnologias:** Next.js, PostgreSQL (Neon), Prisma, publicação na Vercel.
+
+**Requisitos:** Node.js 20 ou superior e Git.
+
+**Executar localmente**
+1. Clonar o repositório:
+   ```
+   git clone https://github.com/JosemarNzola/CadernetaCordenador.git
+   cd CadernetaCordenador
+   ```
+2. Instalar as dependências: `npm install`
+3. Copiar o ficheiro `.env.example` para `.env` e preencher:
+   - `DATABASE_URL` — a connection string da base de dados no Neon;
+   - `SESSION_SECRET` — uma frase longa e aleatória.
+4. Criar as tabelas e os dados fictícios (só numa base de dados nova):
+   ```
+   npm run db:push
+   npm run db:seed
+   ```
+5. Arrancar: `npm run dev` e abrir http://localhost:3000
+
+**Utilizadores de teste (dados fictícios):** `admin`, `coordenador` e `direccao`, todos com a palavra-passe `Teste123!`.
+
+**Verificar a ligação à base de dados:** abrir `/estado`.
 
 ## 2. Manual do utilizador
 *(a preencher: como entrar, registar uma ocorrência, consultar o histórico…)*
