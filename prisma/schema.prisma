@@ -1,0 +1,28 @@
+// Modelo de dados da Caderneta Digital (TEC01)
+// Nesta fase: utilizadores e perfis, necessários para a HU01 e a HU02.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Perfil {
+  id          Int          @id @default(autoincrement())
+  nome        String       @unique // Administrador, Coordenador, Direcção
+  utilizadores Utilizador[]
+}
+
+model Utilizador {
+  id            Int      @id @default(autoincrement())
+  nome          String
+  nomeUtilizador String  @unique
+  palavraPasse  String   // guardada sempre com hash bcrypt (RNF08)
+  activo        Boolean  @default(true)
+  perfilId      Int
+  perfil        Perfil   @relation(fields: [perfilId], references: [id])
+  criadoEm      DateTime @default(now())
+}

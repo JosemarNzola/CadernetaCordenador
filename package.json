@@ -1,0 +1,24 @@
+{
+  "name": "caderneta-digital",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Caderneta Digital do Coordenador de Turno — Lab #02 de Engenharia de Software I (ISPTEC)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "postinstall": "prisma generate",
+    "db:push": "prisma db push",
+    "db:seed": "node prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "bcryptjs": "3.0.3",
+    "next": "15.5.31",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "prisma": "6.19.3"
+  }
+}
