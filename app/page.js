@@ -1,12 +1,17 @@
-export default function PaginaInicial() {
+import { redirect } from "next/navigation";
+import { utilizadorActual } from "@/lib/sessao";
+import FormularioEntrada from "./FormularioEntrada";
+
+export const dynamic = "force-dynamic";
+
+export default async function PaginaEntrada() {
+  if (await utilizadorActual()) redirect("/painel");
+
   return (
-    <section className="cartao">
-      <h1>Caderneta Digital do Coordenador de Turno</h1>
-      <p>
-        Registo e consulta de turmas, alunos, ocorrências e medidas disciplinares, num só lugar,
-        no computador ou no telemóvel.
-      </p>
-      <p className="nota">A entrada com nome de utilizador e palavra-passe estará disponível em breve.</p>
+    <section className="cartao cartao-estreito">
+      <h1>Entrar</h1>
+      <p>Caderneta Digital do Coordenador de Turno</p>
+      <FormularioEntrada />
     </section>
   );
 }

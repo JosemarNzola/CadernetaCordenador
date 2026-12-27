@@ -63,3 +63,43 @@ h2 { font-size: 1.15rem; }
 .ok { color: var(--ok); font-weight: 600; }
 .erro { color: var(--erro); font-weight: 600; }
 .nota { font-size: 0.95rem; }
+
+/* HU01 — entrada e áreas por perfil */
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.sair { display: flex; align-items: center; gap: 0.75rem; margin: 0; }
+.quem { font-size: 0.95rem; }
+
+.cartao-estreito { max-width: 26rem; margin: 0 auto; }
+
+.formulario { display: flex; flex-direction: column; gap: 0.35rem; }
+.formulario label { font-weight: 600; margin-top: 0.75rem; }
+.formulario input {
+  font: inherit;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #5b6475; /* contraste suficiente com o fundo branco */
+  border-radius: 6px;
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.6rem 1.1rem;
+  border: none;
+  border-radius: 6px;
+  background: var(--primaria);
+  color: #ffffff;
+  cursor: pointer;
+}
+.formulario button { margin-top: 1.25rem; }
+button:disabled { opacity: 0.7; cursor: wait; }
+.topo button { background: #ffffff; color: var(--primaria); }
+
+.menu { padding-left: 1.25rem; }
+.menu li { margin: 0.4rem 0; }
+.em-breve { color: #4a5263; font-size: 0.9rem; }
