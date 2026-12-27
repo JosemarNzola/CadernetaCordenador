@@ -59,3 +59,10 @@ A HU02 fica para a Sprint 3: com dois dias de trabalho e nenhuma issue concluíd
 | Mauro | Participei no planeamento; criei as issues TEC01 (#19), DOC01 (#20) e DOC02 (#21); organizei o quadro para a Sprint 2 | Rever o PR da TEC01 e começar a HU01 | Nenhum |
 | Josemar | Participei no planeamento da Sprint 2 | Fazer a TEC01 (#19) e a DOC01 (#20) | Nenhum |
 | Rossana | Participei no planeamento da Sprint 2 | Fazer a DOC02 (#21) e rever o PR da DOC01 | Nenhum |
+
+### Dia 4 — 27/12/2026
+| Membro | O que fiz | O que vou fazer | Impedimentos |
+|---|---|---|---|
+| Mauro | Fiz a HU01 (#2): página de entrada e áreas por perfil; revi a TEC01, a DOC01 e a DOC02; gravei o vídeo da demo | Planeamento da Sprint 3 (HU02) | Nenhum |
+| Josemar | Fiz a TEC01 (#19): projecto, base de dados no Neon e publicação na Vercel; actualizei o README; fiz a DOC01 (#20); revi a HU01 | Planeamento da Sprint 3 | Nenhum |
+| Rossana | Fiz a DOC02 (#21): confirmei os desafios do Kanban na fonte | Rever o PR desta reunião diária; planeamento da Sprint 3 | Nenhum |
