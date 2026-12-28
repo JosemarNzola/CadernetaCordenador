@@ -1,0 +1,43 @@
+# Sprint 3
+
+**Datas:** 28/12/2026 a 31/12/2026 (semanas simuladas 5 e 6)
+**Scrum Master:** Josemar Nzola · **Product Owner:** Mauro Martins · **Developers:** Mauro Martins, Josemar Nzola, Rossana Bastos
+
+---
+
+## 1. Planeamento — 28/12/2026
+
+**Participantes:** Mauro, Josemar, Rossana
+**Duração:** 35 min
+
+### Objectivo da Sprint
+O administrador gere utilizadores e turmas, e o coordenador regista e pesquisa os alunos de cada turma.
+
+### Issues escolhidas
+
+| Issue | Título | Responsável | Revisor |
+|---|---|---|---|
+| #3 | HU02 — Gerir utilizadores e perfis | Josemar | Mauro |
+| #4 | HU03 — Gerir turnos, cursos, classes e turmas | Mauro | Rossana |
+| #5 | HU04 — Registar e pesquisar alunos | Rossana | Josemar |
+| #30 | DOC03 — Relatório de testes da HU01 no README | Rossana | Mauro |
+
+Na Sprint 2 concluímos 4 itens em 2 dias de trabalho. Com 4 dias, escolhemos 4 itens, três deles de código, para que todos os membros programem.
+
+A HU16 (mostrar ou esconder a palavra-passe), criada a partir dos testes da DOC03, fica na lista do produto para uma próxima sprint.
+
+### Plano
+
+| Issue | Tarefas | Depende de |
+|---|---|---|
+| HU02 | Página «Utilizadores» (só Administrador): lista, criação, edição e desactivação; nome de utilizador único; palavra-passe inicial cifrada com bcrypt | — |
+| HU03 | Tabelas Turno, Curso, Classe e Turma; páginas de criação, edição e lista (só Administrador); impedir apagar uma turma com alunos | — |
+| HU04 | Tabela Aluno; registo com número de processo único, nome, data de nascimento, sexo e turma; pesquisa por nome ou número e filtro por turma (Coordenador) | HU03 |
+| DOC03 | Executar os testes de aceitação e de acessibilidade da HU01 na versão publicada e registar os resultados no README | — |
+
+**Ordem:** a HU02, a HU03 e a DOC03 começam no Dia 1. A HU04 começa quando a HU03 estiver juntada à `main`.
+
+### Regras desta sprint
+1. O planeamento é registado no 1.º dia.
+2. Nenhum PR é juntado sem a aprovação de outro membro.
+3. Quem não puder rever avisa no grupo, e o Scrum Master reatribui a revisão no mesmo dia.
