@@ -50,4 +50,21 @@ turmas, alunos, ocorrências, medidas e histórico dos alunos.
 *(a preencher: como entrar, registar uma ocorrência, consultar o histórico…)*
 
 ## 3. Relatório de testes
-*(a preencher: testes feitos, resultado e evidências)*
+**Versão testada:** https://caderneta-cordenador.vercel.app/ (etiqueta `sprint-2`)
+**Data dos testes:** 28/12/2026 · **Testado por:** Rossana Bastos
+**Utilizadores de teste (fictícios):** `admin`, `coordenador`, `direccao` — palavra-passe `Teste123!`
+
+| # | Teste | Resultado esperado | Resultado |
+|---|---|---|---|
+| T1 | Abrir a página inicial sem sessão | Aparece o ecrã «Entrar» | Passou |
+| T2 | Entrar com `admin` e palavra-passe errada | Mensagem «Nome de utilizador ou palavra-passe incorrectos.» | Passou |
+| T3 | Entrar com `admin` / `Teste123!` | Abre a «Área do Administrador» | Passou |
+| T4 | Com o admin, abrir `/coordenador` | Aparece «Não tem permissão» | Passou |
+| T5 | Carregar em «Sair» e abrir `/administrador` | Volta ao ecrã «Entrar» | Passou |
+| T6 | Entrar com `coordenador` e com `direccao` | Cada um vê só a sua área | Passou |
+| T7 | Abrir `/estado` | «Base de dados ligada. Existem 3 perfis e 3 utilizadores de teste.» | Passou |
+| A1 | Usar o ecrã «Entrar» só com o teclado | Consegue-se entrar sem rato | Passou |
+| A2 | Abrir o ecrã «Entrar» no telemóvel | Tudo cabe no ecrã | Passou |
+| A3 | Ver as etiquetas dos campos | Cada campo tem o nome visível | Passou |
+
+**Observação:** no telemóvel não é possível ver a palavra-passe depois de a escrever. Foi registada como melhoria na lista do produto.
