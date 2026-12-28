@@ -7,7 +7,10 @@ export default function PaginaAdministrador() {
     <AreaDoPerfil
       perfil="Administrador"
       titulo="Área do Administrador"
-      opcoes={["Utilizadores e perfis", "Turnos, cursos, classes e turmas"]}
+      opcoes={[
+        { texto: "Utilizadores e perfis", href: "/administrador/utilizadores" },
+        "Turnos, cursos, classes e turmas",
+      ]}
     />
   );
 }

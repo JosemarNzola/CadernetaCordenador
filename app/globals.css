@@ -103,3 +103,32 @@ button:disabled { opacity: 0.7; cursor: wait; }
 .menu { padding-left: 1.25rem; }
 .menu li { margin: 0.4rem 0; }
 .em-breve { color: #4a5263; font-size: 0.9rem; }
+
+/* HU02 — utilizadores */
+.ajuda { margin: 0.15rem 0 0; font-size: 0.9rem; color: #4a5263; }
+.formulario select {
+  font: inherit;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #5b6475;
+  border-radius: 6px;
+  background: #ffffff;
+}
+.accoes { display: flex; align-items: center; gap: 1rem; margin-top: 1.25rem; flex-wrap: wrap; }
+.accoes button { margin-top: 0; }
+.botao {
+  display: inline-block;
+  padding: 0.6rem 1.1rem;
+  border-radius: 6px;
+  background: var(--primaria);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.tabela-rolavel { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 0.55rem 0.6rem; border-bottom: 1px solid #d5d9e0; vertical-align: middle; }
+.accoes-linha { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.accoes-linha form { margin: 0; }
+button.secundario { background: #ffffff; color: var(--primaria); border: 1px solid var(--primaria); padding: 0.35rem 0.8rem; }
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }
