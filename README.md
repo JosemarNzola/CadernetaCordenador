@@ -47,9 +47,24 @@ turmas, alunos, ocorrências, medidas e histórico dos alunos.
 **Verificar a ligação à base de dados:** abrir `/estado`.
 
 ## 2. Manual do utilizador
-*(a preencher: como entrar, registar uma ocorrência, consultar o histórico…)*
+
+**Entrar e sair**
+1. Abrir https://caderneta-cordenador.vercel.app/
+2. Escrever o nome de utilizador e a palavra-passe e carregar em «Entrar».
+3. A aplicação abre a área do seu perfil (Administrador, Coordenador de Turno ou Direcção), só com as opções desse perfil.
+4. Para terminar, carregar em «Sair», no canto superior direito. A sessão também termina sozinha ao fim de 30 minutos.
+
+**Gerir utilizadores (perfil Administrador)**
+1. Na Área do Administrador, carregar em «Utilizadores e perfis».
+2. **Criar:** «Novo utilizador» → preencher o nome completo, o nome de utilizador, a palavra-passe inicial (mínimo 8 caracteres) e o perfil → «Criar utilizador».
+3. **Editar:** «Editar» na linha do utilizador → alterar o nome, o perfil ou a palavra-passe → «Guardar alterações».
+4. **Desactivar:** «Desactivar» na linha do utilizador. Um utilizador desactivado deixa de conseguir entrar; pode voltar a ser activado com «Activar».
+
+*(As restantes funções são acrescentadas a este manual à medida que ficam prontas.)*
 
 ## 3. Relatório de testes
+
+### Testes da HU01 — Autenticação por palavra-passe
 **Versão testada:** https://caderneta-cordenador.vercel.app/ (etiqueta `sprint-2`)
 **Data dos testes:** 28/12/2026 · **Testado por:** Rossana Bastos
 **Utilizadores de teste (fictícios):** `admin`, `coordenador`, `direccao` — palavra-passe `Teste123!`
@@ -67,4 +82,16 @@ turmas, alunos, ocorrências, medidas e histórico dos alunos.
 | A2 | Abrir o ecrã «Entrar» no telemóvel | Tudo cabe no ecrã | Passou |
 | A3 | Ver as etiquetas dos campos | Cada campo tem o nome visível | Passou |
 
-**Observação:** no telemóvel não é possível ver a palavra-passe depois de a escrever. Foi registada como melhoria na lista do produto.
+**Observação:** no telemóvel não é possível ver a palavra-passe depois de a escrever. Foi registada como melhoria na lista do produto (HU16).
+
+### Testes da HU02 — Gerir utilizadores e perfis
+**Versão testada:** versão de teste (Preview) do PR #34 · **Data dos testes:** 28/12/2026 · **Testado por:** Josemar Nzola
+
+| # | Teste | Resultado esperado | Resultado |
+|---|---|---|---|
+| T8 | Entrar como `admin` e abrir «Utilizadores e perfis» | Aparece a lista de utilizadores | Passou |
+| T9 | Criar um utilizador novo com o perfil Coordenador | Mensagem «Utilizador criado» e o utilizador aparece na lista | Passou |
+| T10 | Criar outro utilizador com o mesmo nome de utilizador | Mensagem de erro «Já existe um utilizador com o nome…» | Passou |
+| T11 | Editar o nome do utilizador criado | Mensagem «Alterações guardadas» e o nome actualizado | Passou |
+| T12 | Desactivar o utilizador e tentar entrar com ele | Não consegue entrar | Passou |
+| T13 | Entrar como `coordenador` e abrir `/administrador/utilizadores` | Aparece «Não tem permissão» | Passou |
