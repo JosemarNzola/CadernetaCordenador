@@ -24,7 +24,7 @@ O administrador gere utilizadores e turmas, e o coordenador regista e pesquisa o
 
 Na Sprint 2 concluímos 4 itens em 2 dias de trabalho. Com 4 dias, escolhemos 4 itens, três deles de código, para que todos os membros programem.
 
-A HU16 (mostrar ou esconder a palavra-passe), criada a partir dos testes da DOC03, fica na lista do produto para uma próxima sprint.
+A melhoria encontrada nos testes da DOC03 (mostrar ou esconder a palavra-passe) vai ser registada como HU16 na lista do produto, para uma próxima sprint.
 
 ### Plano
 
@@ -41,3 +41,14 @@ A HU16 (mostrar ou esconder a palavra-passe), criada a partir dos testes da DOC0
 1. O planeamento é registado no 1.º dia.
 2. Nenhum PR é juntado sem a aprovação de outro membro.
 3. Quem não puder rever avisa no grupo, e o Scrum Master reatribui a revisão no mesmo dia.
+
+---
+
+## 2. Reuniões diárias
+
+### Dia 1 — 28/12/2026
+| Membro | O que fiz | O que vou fazer | Impedimentos |
+|---|---|---|---|
+| Mauro | Criei a issue DOC03 (#30); participei no planeamento; revi a DOC03, o planeamento e a HU02 | Fazer a HU03 (#4) | Nenhum |
+| Josemar | Participei no planeamento; submeti o planeamento; organizei o quadro; fiz e testei a HU02 (#3) | Rever a HU04 quando estiver pronta | Nenhum |
+| Rossana | Participei no planeamento; executei os testes da HU01 e escrevi o relatório no README (DOC03, #30) | Criar a issue HU16; rever a HU03 e começar a HU04 (#5) depois da HU03 | Nenhum |
