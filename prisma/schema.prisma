@@ -1,5 +1,5 @@
-// Modelo de dados da Caderneta Digital (TEC01)
-// Nesta fase: utilizadores e perfis, necessários para a HU01 e a HU02.
+// Modelo de dados da Caderneta Digital
+// TEC01/HU01/HU02: utilizadores e perfis · HU03: estrutura da escola e turmas
 
 generator client {
   provider = "prisma-client-js"
@@ -11,18 +11,51 @@ datasource db {
 }
 
 model Perfil {
-  id          Int          @id @default(autoincrement())
-  nome        String       @unique // Administrador, Coordenador, Direcção
+  id           Int          @id @default(autoincrement())
+  nome         String       @unique // Administrador, Coordenador, Direcção
   utilizadores Utilizador[]
 }
 
 model Utilizador {
-  id            Int      @id @default(autoincrement())
-  nome          String
-  nomeUtilizador String  @unique
-  palavraPasse  String   // guardada sempre com hash bcrypt (RNF08)
-  activo        Boolean  @default(true)
-  perfilId      Int
-  perfil        Perfil   @relation(fields: [perfilId], references: [id])
-  criadoEm      DateTime @default(now())
+  id             Int      @id @default(autoincrement())
+  nome           String
+  nomeUtilizador String   @unique
+  palavraPasse   String   // guardada sempre com hash bcrypt (RNF08)
+  activo         Boolean  @default(true)
+  perfilId       Int
+  perfil         Perfil   @relation(fields: [perfilId], references: [id])
+  criadoEm       DateTime @default(now())
+}
+
+// HU03 — estrutura da escola
+model Turno {
+  id     Int     @id @default(autoincrement())
+  nome   String  @unique // ex.: Manhã, Tarde
+  turmas Turma[]
+}
+
+model Curso {
+  id     Int     @id @default(autoincrement())
+  nome   String  @unique // ex.: Informática
+  turmas Turma[]
+}
+
+model Classe {
+  id     Int     @id @default(autoincrement())
+  nome   String  @unique // ex.: 10.ª
+  turmas Turma[]
+}
+
+model Turma {
+  id         Int    @id @default(autoincrement())
+  nome       String // ex.: INF10A
+  anoLectivo String // ex.: 2026/2027
+  turnoId    Int
+  cursoId    Int
+  classeId   Int
+  turno      Turno  @relation(fields: [turnoId], references: [id])
+  curso      Curso  @relation(fields: [cursoId], references: [id])
+  classe     Classe @relation(fields: [classeId], references: [id])
+
+  @@unique([nome, anoLectivo])
 }
