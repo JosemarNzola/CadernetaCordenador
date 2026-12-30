@@ -9,7 +9,8 @@ export default function PaginaAdministrador() {
       titulo="Área do Administrador"
       opcoes={[
         { texto: "Utilizadores e perfis", href: "/administrador/utilizadores" },
-        "Turnos, cursos, classes e turmas",
+        { texto: "Turnos, cursos e classes", href: "/administrador/estrutura/turnos" },
+        { texto: "Turmas", href: "/administrador/turmas" },
       ]}
     />
   );
