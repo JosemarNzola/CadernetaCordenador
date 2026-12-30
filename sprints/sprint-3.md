@@ -52,3 +52,17 @@ A melhoria encontrada nos testes da DOC03 (mostrar ou esconder a palavra-passe) 
 | Mauro | Criei a issue DOC03 (#30); participei no planeamento; revi a DOC03, o planeamento e a HU02 | Fazer a HU03 (#4) | Nenhum |
 | Josemar | Participei no planeamento; submeti o planeamento; organizei o quadro; fiz e testei a HU02 (#3) | Rever a HU04 quando estiver pronta | Nenhum |
 | Rossana | Participei no planeamento; executei os testes da HU01 e escrevi o relatório no README (DOC03, #30) | Criar a issue HU16; rever a HU03 e começar a HU04 (#5) depois da HU03 | Nenhum |
+
+### Dia 2 — 29/12/2026
+| Membro | O que fiz | O que vou fazer | Impedimentos |
+|---|---|---|---|
+| Mauro | Com apoio do Claude, criei as tabelas da HU03 (Turno, Curso, Classe e Turma) na base de dados | Enviar e testar a HU03 | Nenhum |
+| Josemar | Nenhuma actividade registada | — | — |
+| Rossana | Nenhuma actividade registada | — | — |
+
+### Dia 3 — 30/12/2026
+| Membro | O que fiz | O que vou fazer | Impedimentos |
+|---|---|---|---|
+| Mauro | Juntei os PRs pendentes do Dia 1; enviei a HU03 (#4) e testei-a na Preview (T14 a T22) | Rever a HU04 e preparar o fecho da sprint | Nenhum |
+| Josemar | Registei as reuniões diárias dos Dias 2 e 3 | Rever a HU04 | Nenhum |
+| Rossana | Revi e juntei a HU03 | Fazer a HU04 (#5) | Nenhum |
