@@ -132,18 +132,3 @@ th, td { text-align: left; padding: 0.55rem 0.6rem; border-bottom: 1px solid #d5
 button.secundario { background: #ffffff; color: var(--primaria); border: 1px solid var(--primaria); padding: 0.35rem 0.8rem; }
 .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }
-
-/* HU03 — estrutura da escola e turmas */
-.separadores { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 0.5rem 0 1rem; }
-.separadores a { padding: 0.35rem 0.8rem; border: 1px solid #c4cad4; border-radius: 999px; text-decoration: none; }
-.separadores a[aria-current="page"] { background: var(--primaria); color: #ffffff; border-color: var(--primaria); }
-.linha-formulario { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin: 0.75rem 0; }
-.linha-formulario label { font-weight: 600; }
-.linha-formulario input {
-  font: inherit;
-  padding: 0.5rem 0.7rem;
-  border: 1px solid #5b6475;
-  border-radius: 6px;
-  min-width: 10rem;
-}
-.linha-formulario.compacta { margin: 0; }

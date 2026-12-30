@@ -30,18 +30,7 @@ async function main() {
     });
   }
 
-  // HU03 — estrutura da escola (dados de exemplo)
-  for (const nome of ["Manhã", "Tarde"]) {
-    await prisma.turno.upsert({ where: { nome }, update: {}, create: { nome } });
-  }
-  for (const nome of ["Informática", "Electricidade", "Mecânica"]) {
-    await prisma.curso.upsert({ where: { nome }, update: {}, create: { nome } });
-  }
-  for (const nome of ["10.ª", "11.ª", "12.ª", "13.ª"]) {
-    await prisma.classe.upsert({ where: { nome }, update: {}, create: { nome } });
-  }
-
-  console.log("Dados fictícios criados: perfis, utilizadores, turnos, cursos e classes.");
+  console.log("Dados fictícios criados: 3 perfis e 3 utilizadores.");
 }
 
 main()
