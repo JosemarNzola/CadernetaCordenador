@@ -1,5 +1,5 @@
 // Modelo de dados da Caderneta Digital
-// TEC01/HU01/HU02: utilizadores e perfis · HU03: estrutura da escola e turmas
+// TEC01/HU01/HU02: utilizadores e perfis · HU03: estrutura da escola e turmas · HU04: alunos
 
 generator client {
   provider = "prisma-client-js"
@@ -56,6 +56,19 @@ model Turma {
   turno      Turno  @relation(fields: [turnoId], references: [id])
   curso      Curso  @relation(fields: [cursoId], references: [id])
   classe     Classe @relation(fields: [classeId], references: [id])
+  alunos     Aluno[]
 
   @@unique([nome, anoLectivo])
+}
+
+// HU04 — alunos (apenas dados fictícios: Lei n.º 22/11)
+model Aluno {
+  id             Int      @id @default(autoincrement())
+  numeroProcesso String   @unique
+  nome           String
+  dataNascimento DateTime @db.Date
+  sexo           String   // "F" ou "M"
+  turmaId        Int
+  turma          Turma    @relation(fields: [turmaId], references: [id])
+  criadoEm       DateTime @default(now())
 }
