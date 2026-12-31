@@ -60,6 +60,17 @@ turmas, alunos, ocorrências, medidas e histórico dos alunos.
 3. **Editar:** «Editar» na linha do utilizador → alterar o nome, o perfil ou a palavra-passe → «Guardar alterações».
 4. **Desactivar:** «Desactivar» na linha do utilizador. Um utilizador desactivado deixa de conseguir entrar; pode voltar a ser activado com «Activar».
 
+**Turnos, cursos, classes e turmas (perfil Administrador)**
+1. Na Área do Administrador, carregar em «Turnos, cursos e classes».
+2. Escolher o separador (Turnos, Cursos ou Classes), escrever o nome na caixa e carregar em «Acrescentar». Para mudar um nome, alterá-lo na lista e carregar em «Guardar». Só é possível apagar um elemento que não esteja a ser usado por nenhuma turma.
+3. No separador «Turmas», carregar em «Nova turma» → preencher o nome (ex.: INF10A), o ano lectivo (ex.: 2026/2027), o turno, o curso e a classe → «Criar turma». Não é possível repetir a mesma turma no mesmo ano lectivo, nem apagar uma turma que tenha alunos.
+
+**Alunos (perfil Coordenador de Turno)**
+1. Na Área do Coordenador, carregar em «Alunos».
+2. **Registar:** «Registar aluno» → preencher o número de processo, o nome, a data de nascimento, o sexo e a turma → «Registar aluno». O número de processo não pode repetir-se.
+3. **Pesquisar:** escrever o nome ou o número de processo na caixa «Pesquisar» e, se quiser, escolher a turma → «Procurar».
+4. **Editar:** «Editar» na linha do aluno → alterar os dados → «Guardar alterações».
+
 *(As restantes funções são acrescentadas a este manual à medida que ficam prontas.)*
 
 ## 3. Relatório de testes
@@ -95,3 +106,30 @@ turmas, alunos, ocorrências, medidas e histórico dos alunos.
 | T11 | Editar o nome do utilizador criado | Mensagem «Alterações guardadas» e o nome actualizado | Passou |
 | T12 | Desactivar o utilizador e tentar entrar com ele | Não consegue entrar | Passou |
 | T13 | Entrar como `coordenador` e abrir `/administrador/utilizadores` | Aparece «Não tem permissão» | Passou |
+
+### Testes da HU03 — Gerir turnos, cursos, classes e turmas
+**Versão testada:** versão de teste (Preview) do PR da HU03 · **Data dos testes:** 30/12/2026 · **Testado por:** Mauro Martins
+
+| # | Teste | Resultado esperado | Resultado |
+|---|---|---|---|
+| T14 | Abrir «Turnos, cursos e classes» | Aparecem os turnos Manhã e Tarde | Passou |
+| T15 | Acrescentar o turno «Noite» | Mensagem «Turno «Noite» acrescentado.» | Passou |
+| T16 | Acrescentar outra vez o turno «Manhã» | Erro «Já existe o turno «Manhã».» | Passou |
+| T17 | Mudar o nome do curso «Mecânica» para «Mecânica Industrial» | Mensagem «Alteração guardada.» | Passou |
+| T18 | Criar a turma INF10A (2026/2027, Manhã, Informática, 10.ª) | Mensagem «Turma criada.» e a turma na lista | Passou |
+| T19 | Criar outra vez a turma INF10A em 2026/2027 | Erro «Já existe a turma INF10A em 2026/2027.» | Passou |
+| T20 | Editar a turma INF10A e mudar o turno para Tarde | Mensagem «Alterações guardadas.» | Passou |
+| T21 | Apagar o turno Tarde, usado pela INF10A | Erro «Não é possível apagar…» | Passou |
+| T22 | Entrar como `coordenador` e abrir `/administrador/turmas` | Aparece «Não tem permissão» | Passou |
+
+### Testes da HU04 — Registar e pesquisar alunos
+**Versão testada:** versão de teste (Preview) do PR da HU04 · **Data dos testes:** 31/12/2026 · **Testado por:** Josemar Nzola
+
+| # | Teste | Resultado esperado | Resultado |
+|---|---|---|---|
+| T23 | Entrar como `coordenador` e abrir «Alunos» | «Ainda não há alunos registados.» | Passou |
+| T24 | Registar o aluno 1001 (fictício) na turma INF10A | Mensagem «Aluno registado.» e o aluno na lista | Passou |
+| T25 | Registar outro aluno com o número 1001 | Erro «Já existe um aluno com o número de processo 1001.» | Passou |
+| T26 | Pesquisar «Teste» | Aparece o aluno registado | Passou |
+| T27 | Editar o nome do aluno | Mensagem «Alterações guardadas.» | Passou |
+| T28 | Entrar como `admin` e abrir `/coordenador/alunos` | Aparece «Não tem permissão» | Passou |
