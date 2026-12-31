@@ -7,7 +7,13 @@ export default function PaginaCoordenador() {
     <AreaDoPerfil
       perfil="Coordenador"
       titulo="Área do Coordenador de Turno"
-      opcoes={["Alunos", "Ocorrências", "Medidas", "Encarregados de educação", "Relatórios"]}
+      opcoes={[
+        { texto: "Alunos", href: "/coordenador/alunos" },
+        "Ocorrências",
+        "Medidas",
+        "Encarregados de educação",
+        "Relatórios",
+      ]}
     />
   );
 }
